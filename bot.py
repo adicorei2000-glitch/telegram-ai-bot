@@ -107,7 +107,10 @@ SOCIAL_MEDIA_HOSTS = (
     "pinterest.com", "pin.it",
 )
 
-logging.basicConfig(level=logging.WARNING)
+logging.basicConfig(
+    level=logging.WARNING,
+    format="%(asctime)s %(levelname)s:%(name)s: %(message)s",
+)
 logger = logging.getLogger("telegram_ai")
 
 client = AsyncOpenAI(
