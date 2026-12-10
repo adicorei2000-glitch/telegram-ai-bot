@@ -1,0 +1,27 @@
+[Unit]
+Description=MARK 2 Telegram AI bot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=mark2
+Group=mark2
+WorkingDirectory=/opt/mark2
+EnvironmentFile=/etc/mark2.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/mark2/.venv/bin/python /opt/mark2/bot.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/mark2
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

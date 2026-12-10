@@ -1,0 +1,13 @@
+defusedxml==0.7.1
+openai==3.28.0
+openpyxl==3.1.5
+pillow==13.0.0
+pypdf==6.21.4
+pypdfium2==5.14.0
+python-docx==1.2.0
+python-dotenv==1.2.4
+python-pptx==1.0.2
+python-telegram-bot==22.8
+reportlab==5.1.0
+torch==2.15.0
+transformers==5.22.1
